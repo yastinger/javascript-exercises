@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+    <script>
+
+        function add7(n1) {
+        
+            return n1 + 7;
+        }
+        console.log(add7(10))
+
+        function multiply(n1, n2) {
+        
+            return n1 * n2;
+        }
+
+        console.log(multiply(3,2))
+
+        function capitalize(word) {
+            result = "" 
+            for (i = 0; i < word.length; i++) {
+                result += i === 0 ? word.charAt(i).toUpperCase()  
+                : word.charAt(i).toLowerCase()
+            }
+            return result
+        }
+
+        console.log(capitalize("aBcD!"))
+
+        function lastLetter(word) {
+            return word.at(-1);
+        }
+        console.log(lastLetter("Hello"))
+    </script>
+</body>
+</html>
