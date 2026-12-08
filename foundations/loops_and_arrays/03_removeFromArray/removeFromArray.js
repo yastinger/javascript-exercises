@@ -1,8 +1,12 @@
 const removeFromArray = function(arr, ...toRemove) {
 
-    for (let element of toRemove ) {
-        arr.splice(arr.indexOf(element), 1);
+   
+        for (let element of toRemove ) {
+        while(arr.includes(element)) {
+            arr.splice(arr.indexOf(element), 1);
+        }
     }
+    
     
     return arr;
 };
